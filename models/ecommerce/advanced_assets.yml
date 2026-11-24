@@ -32,6 +32,10 @@ models:
   description: 客户按日初历史成交阶段划分的有效期，左闭右开。
   semantic_model: {enabled: true}
   columns:
+  - name: stage_version_id
+    description: 消费阶段版本键，由用户编号、冒号及生效日 YYYY-MM-DD 组成，用于唯一标识同一用户的一段历史。
+    data_type: varchar(32)
+    data_tests: [not_null, unique]
   - name: user_id
     entity: {type: natural, name: buyer_history}
   - name: valid_from

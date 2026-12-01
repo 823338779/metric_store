@@ -1,0 +1,7 @@
+version: 2
+metrics:
+  - name: agent_acceptance_order_value
+    label: "验收客单价"
+    type: ratio
+    numerator: paid_revenue
+    denominator: paid_orders
